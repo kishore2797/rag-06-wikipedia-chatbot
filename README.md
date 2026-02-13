@@ -63,6 +63,18 @@ npm run dev
 
 Open http://localhost:5173 — add topics, build your knowledge base, and chat.
 
+## 📦 Example
+
+A minimal runnable example is in the `example/` folder:
+
+```bash
+cd example
+pip install -r requirements.txt
+python example.py
+```
+
+It fetches a Wikipedia summary, chunks and embeds it, and runs a query (LLM step is noted for the full app).
+
 ## 📖 What You'll Learn
 
 1. How to build RAG over live, dynamic data sources
